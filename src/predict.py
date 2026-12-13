@@ -109,7 +109,7 @@ def predict(work, requests_path, model_dir, output, chunk_size=2500, limit=None)
                 'source_requests': requests_path.name,
                 'stepik_ndcg10': None,
                 'chunk_size': chunk_size,
-                'note': 'Балл 0,17932 относится к сохранённому submission/answer.csv'})
+                'note': 'Измеренный балл сохранённого ответа указан в models/manifest.json'})
 
 
 if __name__ == '__main__':

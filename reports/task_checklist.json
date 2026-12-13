@@ -1,0 +1,29 @@
+{
+  "configuration": "base_dense_session_short",
+  "stepik_ndcg10": 0.17837,
+  "requirements": {
+    "i2i_recommendations_from_events_and_metadata": "implemented",
+    "main_answer": {
+      "status": "verified",
+      "path": "submission/answer.csv",
+      "sha256_matches": true,
+      "stepik_ndcg10": 0.17837
+    },
+    "extended_answer": {
+      "status": "pending_calculation_or_validation",
+      "path": "submission/answer_extra.csv",
+      "expected_requests": 539098,
+      "present": false
+    },
+    "production_design": "documented in README; batch scenario, not a deployed online service",
+    "past_only_features": "implemented; boundary and future-event unit cases passed",
+    "runtime": "main set measured at 453.22 seconds; full extended runtime not yet measured",
+    "code_models_data_analysis_and_run_commands": "present"
+  },
+  "optional_metrics": {
+    "recall100_after_ranking": "reported",
+    "recall100_candidate_generation": "not separately reported; full-pool coverage is reported instead"
+  },
+  "tests_passed": 18,
+  "complete_delivery": false
+}
