@@ -2,5 +2,5 @@
   "initial_archive": "i2i_recsys_solution.zip",
   "initial_archive_sha256": "00b306e387e3b069369456ecca7938804203ac4ed2df5a86e6853a4924f07898",
   "note": "Initial two-stage implementation came from the supplied archive; final feature sources, training contexts and blend were evaluated separately.",
-  "confirmed_answer_sha256": "6780cfe5166adf67e5e2730032115f9ba27d9d44d6e28eaf48f32bc9afd50157"
+  "confirmed_answer_sha256": "0d7ae27daf6135b049d324a4445b8a4460fdfd3ebfdc0c2c77cb380aa67d9a4b"
 }

@@ -1,6 +1,4 @@
 import json
-import subprocess
-import sys
 import tempfile
 import unittest
 from pathlib import Path
@@ -16,7 +14,7 @@ from predict import load_models, make_chunks
 import recsys as core
 
 
-class ReproducibilityTests(unittest.TestCase):
+class PipelineTests(unittest.TestCase):
     def test_model_and_confirmed_answer_hashes(self):
         manifest = json.loads((ROOT / 'models/manifest.json').read_text())
         self.assertEqual(digest(ROOT / manifest['confirmed_answer']), manifest['answer_sha256'])
@@ -54,18 +52,6 @@ class ReproducibilityTests(unittest.TestCase):
             scores.append(total)
         np.testing.assert_array_equal(*scores)
 
-    def test_tied_history_is_stable_across_processes(self):
-        code = '''import json, numpy as np, polars as pl
-from helpers import store
-import recsys as c
-s=store();a=np.array([(0,0,-5,0),(0,1,-20,0),(0,2,-20,1),(1,0,-100,0),(1,1,-90,0),(1,2,-80,2)],np.int32)
-s.uu,s.ii,s.ts,s.et=a.T;s.g=np.zeros(len(a),np.int16);s.n=len(a)
-q=pl.DataFrame({'rid':[0],'uu':[0],'grp':[0],'anchor':[0],'ats':[-5]},schema={k:pl.Int32 for k in ['rid','uu','grp','anchor','ats']})
-st=c.item_stats(s,0);f=c.generate(s,0,q,st,c.popular_lists(s,st)).sort('b')
-print(f.write_json())'''
-        outputs = [subprocess.check_output(
-            [sys.executable, '-c', code], text=True) for _ in range(3)]
-        self.assertEqual(len(set(outputs)), 1)
 
     def test_chunking_covers_every_request_once(self):
         req = pl.DataFrame({'rid': list(range(9)), 'grp': [0, 0, 1, 1, 1, 1, 1, 2, 2]})

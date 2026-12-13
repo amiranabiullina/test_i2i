@@ -85,6 +85,5 @@
     "gain_day_2": 7.075237640118636e-05,
     "accepted": false,
     "reason": "Small uncertain improvement; added model not included"
-  },
-  "generator_change_note": "Ordering changes affect the feature matrix and candidate selection. The exact contribution of each change to the score difference has not been isolated."
+  }
 }

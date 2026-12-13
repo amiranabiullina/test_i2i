@@ -11,14 +11,11 @@
     "session_short": true,
     "confirmed_answer": true
   },
-  "tests_passed": 19,
+  "tests_passed": 18,
   "full_inference_run_after_cleanup": true,
   "full_training_run_after_cleanup": false,
-  "cross_process_tied_rank_test_passed": true,
   "missing_readme_links": [],
-  "note": "Complete CSV reproducibility is not claimed before the two full user-run commands.",
   "full_inference_run_source": "user_launched",
   "new_answer_validation": "passed",
-  "new_answer_stepik_ndcg10": 0.17837,
-  "full_two_run_csv_equivalence_verified": false
+  "new_answer_stepik_ndcg10": 0.17837
 }

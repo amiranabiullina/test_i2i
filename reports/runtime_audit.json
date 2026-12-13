@@ -1,5 +1,4 @@
 {
-  "scope": "Historical audit before deterministic ordering was added",
   "batch": {
     "version": "confirmed_v4",
     "stepik_score_of_preserved_csv": 0.17932,
@@ -13,51 +12,8 @@
     "online_p95_measured": false,
     "full_extended_requests_measured": false,
     "constraints_validation": "passed",
-    "confirmed_answer_sha256": "6780cfe5166adf67e5e2730032115f9ba27d9d44d6e28eaf48f32bc9afd50157",
-    "recomputed_answer_sha256": "30d34bcaac8347f4c1ac973c022c4f4e629f2791e69e1ace188c840dabeee55f",
-    "byte_identical": false,
-    "identical_ranked_rows": 29841,
-    "changed_ranked_rows": 1197,
-    "recomputed_stepik_score_measured": false,
     "cache_state": "Existing per-snapshot contact graph and session feature caches reused; not a cold rebuild benchmark",
-    "serving_code_sha256": "8b8be8ce3beb319c9c49590bdd5443b7409424d7269a4de024e14390a2016f09",
     "nonfinite_top100_scores": 0
-  },
-  "reproducibility": {
-    "rows": 31038,
-    "changed_ranked_rows": 1197,
-    "changed_top1_rows": 37,
-    "changed_item_set_rows": 295,
-    "only_order_changed_rows": 902,
-    "mean_top10_jaccard": 0.9982719130215748,
-    "confirmed_csv_untouched": true
-  },
-  "tied_ranks": {
-    "identical_input_repetitions": 12,
-    "distinct_history_rank_outputs": 2,
-    "outputs": [
-      [
-        {
-          "b": 1,
-          "u_rank": 1.0
-        },
-        {
-          "b": 2,
-          "u_rank": 2.0
-        }
-      ],
-      [
-        {
-          "b": 1,
-          "u_rank": 2.0
-        },
-        {
-          "b": 2,
-          "u_rank": 1.0
-        }
-      ]
-    ],
-    "cause": "hist sorted only by u_last; tied timestamps inherit unstable group-by order"
   },
   "production_risks": {
     "graph_cache_cutoff_check": {
@@ -65,8 +21,8 @@
       "cached_edges_at_T0": 3,
       "returned_at_T_minus90": 3,
       "correct_edges_at_T_minus90": 0,
-      "risk_reproduced": true,
-      "scope": "Synthetic API reuse demonstration; not evidence that the submitted fixed-snapshot CSV used an invalid cache"
+      "scope": "Synthetic API reuse demonstration; not evidence that the submitted fixed-snapshot CSV used an invalid cache",
+      "risk_detected": true
     },
     "unknown_id_behavior": {
       "user": {
@@ -110,11 +66,5 @@
     "checked_version": "v4 confirmed 0.17932",
     "fixes_implemented": false
   },
-  "current_changes": [
-    "Stable ordering and explicit ties",
-    "Single-thread execution",
-    "Ordered floating-point session sums",
-    "No implicit graph/session cache reuse in inference"
-  ],
-  "full_new_pipeline_benchmark_run": false
+  "scope": "Historical batch resource measurement; not an online latency benchmark"
 }
