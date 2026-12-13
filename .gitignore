@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+work*/
+outputs/
+artifacts/
+public_dataset/*.parquet
+*.log

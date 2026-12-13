@@ -1,0 +1,4 @@
+-r requirements.txt
+pandas==2.3.3
+ipykernel>=6
+nbconvert>=7,<8

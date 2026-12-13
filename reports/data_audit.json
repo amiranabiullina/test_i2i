@@ -1,0 +1,454 @@
+{
+  "source_files": {
+    "catalog": {
+      "sha256": "e9f144e538038f80723afaa6fd7d5eba73859546c32f1db4a06a94bbec23a2ec",
+      "bytes": 128118728
+    },
+    "history": {
+      "sha256": "064eb96a435bfb2b075ac5744e37f2988257cbfbed828635a073f6695a97f249",
+      "bytes": 1742818267
+    },
+    "requests": {
+      "sha256": "9ac8b89384fbeaa4dacfe8cb6a67a186ebaa0ab2f36410c2b91eb9022d084b36",
+      "bytes": 632141
+    },
+    "requests_extra": {
+      "sha256": "cef8e04ed6cf1c0963756e68762f4c74aefa9ff547d05dd9069f64b59ed230ae",
+      "bytes": 10694144
+    }
+  },
+  "schema": {
+    "catalog": {
+      "rows": 18702097,
+      "fields": {
+        "item_id": "int32",
+        "microcat_id": "int32",
+        "location_id": "int32",
+        "region_id": "int32"
+      },
+      "nulls": {
+        "item_id": 0,
+        "microcat_id": 0,
+        "location_id": 0,
+        "region_id": 159493
+      }
+    },
+    "history": {
+      "rows": 103244454,
+      "fields": {
+        "user_id": "int32",
+        "item_id": "int32",
+        "event_type": "large_string",
+        "event_time_offset_us": "int64",
+        "microcat_id": "int32",
+        "location_id": "int32",
+        "region_id": "int32"
+      },
+      "nulls": {
+        "user_id": 0,
+        "item_id": 0,
+        "event_type": 0,
+        "event_time_offset_us": 0,
+        "microcat_id": 0,
+        "location_id": 0,
+        "region_id": 698955
+      }
+    },
+    "requests": {
+      "rows": 31038,
+      "fields": {
+        "request_id": "large_string",
+        "user_id": "int32",
+        "anchor_item_id": "int32",
+        "anchor_view_offset_us": "int64"
+      },
+      "nulls": {
+        "request_id": 0,
+        "user_id": 0,
+        "anchor_item_id": 0,
+        "anchor_view_offset_us": 0
+      }
+    },
+    "requests_extra": {
+      "rows": 539098,
+      "fields": {
+        "request_id": "large_string",
+        "user_id": "int32",
+        "anchor_item_id": "int32",
+        "anchor_view_offset_us": "int64"
+      },
+      "nulls": {
+        "request_id": 0,
+        "user_id": 0,
+        "anchor_item_id": 0,
+        "anchor_view_offset_us": 0
+      }
+    }
+  },
+  "catalog": {
+    "rows": 18702097,
+    "unique_items": 18702097,
+    "microcats": 27,
+    "regions": 85,
+    "missing_region": 159493
+  },
+  "events": [
+    {
+      "event_type": "favorite",
+      "rows": 7309630,
+      "users": 878169,
+      "items": 3268688,
+      "min_t": -2419200000000,
+      "max_t": -1000000,
+      "subsecond_rows": 0
+    },
+    {
+      "event_type": "first_text_message",
+      "rows": 1787777,
+      "users": 433908,
+      "items": 1144995,
+      "min_t": -2419199000000,
+      "max_t": -2000000,
+      "subsecond_rows": 0
+    },
+    {
+      "event_type": "view",
+      "rows": 94147047,
+      "users": 2228957,
+      "items": 10278384,
+      "min_t": -2419200000000,
+      "max_t": -1000000,
+      "subsecond_rows": 0
+    }
+  ],
+  "contacts": {
+    "raw_rows": 1787777,
+    "unique_pairs": 1783594,
+    "rows_beyond_first_pair": 4183,
+    "duplicate_user_item_time_rows": 213,
+    "max_rows_one_pair": 2106,
+    "repeated_pairs": 956
+  },
+  "repeated_contact_examples": [
+    {
+      "user_id": 1092281293,
+      "item_id": -1270234956,
+      "rows": 2106,
+      "times": 2106,
+      "earliest": -674625000000,
+      "latest": -402000000
+    },
+    {
+      "user_id": 1092281293,
+      "item_id": 400877536,
+      "rows": 144,
+      "times": 144,
+      "earliest": -1215437000000,
+      "latest": -6261000000
+    },
+    {
+      "user_id": 1092281293,
+      "item_id": -603900216,
+      "rows": 56,
+      "times": 56,
+      "earliest": -633229000000,
+      "latest": -318801000000
+    },
+    {
+      "user_id": 1092281293,
+      "item_id": -1308152467,
+      "rows": 47,
+      "times": 47,
+      "earliest": -633060000000,
+      "latest": -90181000000
+    },
+    {
+      "user_id": 1092281293,
+      "item_id": 299562307,
+      "rows": 28,
+      "times": 28,
+      "earliest": -590094000000,
+      "latest": -1560000000
+    },
+    {
+      "user_id": 1092281293,
+      "item_id": -1332923295,
+      "rows": 20,
+      "times": 20,
+      "earliest": -632486000000,
+      "latest": -94380000000
+    },
+    {
+      "user_id": 995557167,
+      "item_id": 853290064,
+      "rows": 17,
+      "times": 17,
+      "earliest": -2178285000000,
+      "latest": -29608000000
+    },
+    {
+      "user_id": 995557167,
+      "item_id": -1291646000,
+      "rows": 17,
+      "times": 17,
+      "earliest": -780599000000,
+      "latest": -417958000000
+    },
+    {
+      "user_id": 1092281293,
+      "item_id": 1108216952,
+      "rows": 15,
+      "times": 15,
+      "earliest": -528972000000,
+      "latest": -625000000
+    },
+    {
+      "user_id": 1092281293,
+      "item_id": -432552060,
+      "rows": 15,
+      "times": 15,
+      "earliest": -599345000000,
+      "latest": -364315000000
+    }
+  ],
+  "catalog_history_alignment": {
+    "history_rows": 103244454,
+    "outside_final_catalog": 26009428,
+    "changed_microcat": 49622,
+    "changed_region": 491442,
+    "changed_location": 633787
+  },
+  "item_metadata_variation": {
+    "observed_items": 10349822,
+    "multiple_microcats": 3593,
+    "multiple_regions": 27385,
+    "multiple_locations": 38293
+  },
+  "simultaneous_metadata_conflicts": {
+    "conflicting_item_timestamp_groups": 0,
+    "affected_items": 0
+  },
+  "requests": {
+    "rows": 539098,
+    "unique_request_ids": 539098,
+    "min_anchor": -21600000000,
+    "max_anchor": -1000000,
+    "anchors_missing_catalog": 0,
+    "small_not_in_extra": 0,
+    "anchor_view_missing_from_log": 0
+  },
+  "daily": [
+    {
+      "day_index": -28,
+      "views": 3044906,
+      "favorites": 240618,
+      "messages": 56731,
+      "users": 415145
+    },
+    {
+      "day_index": -27,
+      "views": 3023622,
+      "favorites": 238230,
+      "messages": 56624,
+      "users": 413335
+    },
+    {
+      "day_index": -26,
+      "views": 3011692,
+      "favorites": 236739,
+      "messages": 56106,
+      "users": 409326
+    },
+    {
+      "day_index": -25,
+      "views": 2941523,
+      "favorites": 228722,
+      "messages": 54438,
+      "users": 393043
+    },
+    {
+      "day_index": -24,
+      "views": 3089884,
+      "favorites": 239725,
+      "messages": 56180,
+      "users": 404858
+    },
+    {
+      "day_index": -23,
+      "views": 3207251,
+      "favorites": 253164,
+      "messages": 57921,
+      "users": 429130
+    },
+    {
+      "day_index": -22,
+      "views": 3182556,
+      "favorites": 246905,
+      "messages": 60279,
+      "users": 423117
+    },
+    {
+      "day_index": -21,
+      "views": 3340544,
+      "favorites": 258661,
+      "messages": 62020,
+      "users": 428119
+    },
+    {
+      "day_index": -20,
+      "views": 3399565,
+      "favorites": 269537,
+      "messages": 63278,
+      "users": 438452
+    },
+    {
+      "day_index": -19,
+      "views": 3328579,
+      "favorites": 259405,
+      "messages": 62387,
+      "users": 428025
+    },
+    {
+      "day_index": -18,
+      "views": 3377015,
+      "favorites": 262235,
+      "messages": 62127,
+      "users": 419898
+    },
+    {
+      "day_index": -17,
+      "views": 3560334,
+      "favorites": 276934,
+      "messages": 63928,
+      "users": 438158
+    },
+    {
+      "day_index": -16,
+      "views": 3521059,
+      "favorites": 278898,
+      "messages": 63992,
+      "users": 451605
+    },
+    {
+      "day_index": -15,
+      "views": 3427385,
+      "favorites": 264224,
+      "messages": 64042,
+      "users": 440568
+    },
+    {
+      "day_index": -14,
+      "views": 3399325,
+      "favorites": 260644,
+      "messages": 65820,
+      "users": 434939
+    },
+    {
+      "day_index": -13,
+      "views": 3346207,
+      "favorites": 257618,
+      "messages": 64431,
+      "users": 431758
+    },
+    {
+      "day_index": -12,
+      "views": 3349994,
+      "favorites": 260512,
+      "messages": 64236,
+      "users": 429901
+    },
+    {
+      "day_index": -11,
+      "views": 3365419,
+      "favorites": 257640,
+      "messages": 63846,
+      "users": 423849
+    },
+    {
+      "day_index": -10,
+      "views": 3572959,
+      "favorites": 278266,
+      "messages": 66636,
+      "users": 439207
+    },
+    {
+      "day_index": -9,
+      "views": 3516510,
+      "favorites": 274194,
+      "messages": 66800,
+      "users": 450805
+    },
+    {
+      "day_index": -8,
+      "views": 3415441,
+      "favorites": 263978,
+      "messages": 65341,
+      "users": 442680
+    },
+    {
+      "day_index": -7,
+      "views": 3451769,
+      "favorites": 265545,
+      "messages": 69075,
+      "users": 446497
+    },
+    {
+      "day_index": -6,
+      "views": 3517141,
+      "favorites": 273818,
+      "messages": 73696,
+      "users": 456647
+    },
+    {
+      "day_index": -5,
+      "views": 3484603,
+      "favorites": 270798,
+      "messages": 71354,
+      "users": 452312
+    },
+    {
+      "day_index": -4,
+      "views": 3431332,
+      "favorites": 262760,
+      "messages": 69949,
+      "users": 437193
+    },
+    {
+      "day_index": -3,
+      "views": 3639684,
+      "favorites": 279414,
+      "messages": 69684,
+      "users": 452478
+    },
+    {
+      "day_index": -2,
+      "views": 3636689,
+      "favorites": 279913,
+      "messages": 68866,
+      "users": 466503
+    },
+    {
+      "day_index": -1,
+      "views": 3564059,
+      "favorites": 270533,
+      "messages": 67990,
+      "users": 454530
+    }
+  ],
+  "view_duplicate_audit": {
+    "user_hash_mod": 64,
+    "rows": 1498765,
+    "unique_rows": 1471216
+  },
+  "source_files_modified": false,
+  "seconds": 19.756995083007496,
+  "repairs": {
+    "source_files_modified": false,
+    "note": "Canonical first-contact statistics were checked in the audit; original source files were not rewritten."
+  },
+  "unresolved": [
+    "Historical catalogue availability is unobserved.",
+    "Metadata disagreement can reflect edits, logging semantics or anonymisation; the cause is not identifiable.",
+    "Empty-truth aggregation in the hidden scorer is unspecified."
+  ]
+}

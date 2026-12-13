@@ -1,0 +1,90 @@
+{
+  "protocol": "common T; full supplied catalogue truth; macro mean over nonempty target queries",
+  "historical_days_reused": true,
+  "models_day_1": {
+    "base": {
+      "ndcg10": 0.1732753600162663,
+      "recall10": 0.24387731932168272,
+      "recall100": 0.42306187203889606,
+      "n_requests": 9703
+    },
+    "dense": {
+      "ndcg10": 0.1737838557409169,
+      "recall10": 0.24440906014042388,
+      "recall100": 0.4255152729368534
+    },
+    "session_short": {
+      "ndcg10": 0.17364480604199642,
+      "recall10": 0.24493990061953483,
+      "recall100": 0.42504943721760163,
+      "n_requests": 9703
+    }
+  },
+  "selected_blend": {
+    "weights": {
+      "base": 0.125,
+      "dense": 0.375,
+      "session_short": 0.5
+    },
+    "day_1": {
+      "ndcg10": 0.17460753072593863,
+      "recall100": 0.4258463448306113
+    },
+    "day_2": {
+      "ndcg10": 0.1770742941734503,
+      "recall100": 0.435306059831282
+    },
+    "selection": "weight chosen on day 1, fixed for day 2"
+  },
+  "candidate_coverage": {
+    "1": {
+      "positive_queries": 9703,
+      "target_pairs": 17195,
+      "pool_target_pairs": 7859,
+      "macro_pool_recall": 0.49962848222381107,
+      "pool_oracle_ndcg10": 0.5185020120837737,
+      "cold_target_share": 0.3362605408548997,
+      "pool_rows": 2838686,
+      "mean_candidates": 388.861095890411,
+      "scope": "valid region/microcategory, full supplied catalogue, common T"
+    },
+    "2": {
+      "positive_queries": 8967,
+      "target_pairs": 15477,
+      "pool_target_pairs": 7362,
+      "macro_pool_recall": 0.5055865493656985,
+      "pool_oracle_ndcg10": 0.5239816135148351,
+      "cold_target_share": 0.31782645215481037,
+      "pool_rows": 2608410,
+      "mean_candidates": 382.2406213364596,
+      "scope": "valid region/microcategory, full supplied catalogue, common T"
+    }
+  },
+  "stepik_results": [
+    {
+      "name": "base",
+      "ndcg10": 0.17562
+    },
+    {
+      "name": "base_dense",
+      "ndcg10": 0.17895
+    },
+    {
+      "name": "base_dense_session_short",
+      "ndcg10": 0.17932
+    },
+    {
+      "name": "same_weights_deterministic_generator",
+      "ndcg10": 0.17837,
+      "answer_sha256": "0d7ae27daf6135b049d324a4445b8a4460fdfd3ebfdc0c2c77cb380aa67d9a4b"
+    }
+  ],
+  "stepik_score_source": "reported_by_user",
+  "further_training": {
+    "rank_xendcg_best_blend_gain_day_1": 0.0003713873476006913,
+    "gain_day_2": 7.075237640118636e-05,
+    "accepted": false,
+    "reason": "Small uncertain improvement; added model not included"
+  },
+  "generator_change_note": "Ordering changes affect the feature matrix and candidate selection. The exact contribution of each change to the score difference has not been isolated."
+}
